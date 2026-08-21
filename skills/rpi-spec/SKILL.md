@@ -1,5 +1,6 @@
 ---
 name: rpi-spec
+disable-model-invocation: true
 description: Use only when scattered requirements must be normalized into a formal RPI spec artifact before research or planning. Not for ordinary chat clarification, lightweight scoping, or simple task breakdown.
 ---
 # rpi-spec

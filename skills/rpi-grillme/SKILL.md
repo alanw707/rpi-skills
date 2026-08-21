@@ -1,5 +1,6 @@
 ---
 name: rpi-grillme
+disable-model-invocation: true
 description: Greenfield interrogator for brand-new or too-thin codebases. Use to resolve scope, terminology, stack, architecture, bootstrap shape, and first slice before planning.
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: rpi-review
+disable-model-invocation: true
 description: Use after rpi-implement (post-implementation) or rpi-plan (planning review) to validate the rpi artifact chain, perform a two-axis code review on the touched slice, and surface inline architecture deepening opportunities — every finding routed back to the originating rpi phase, including `rpi-grillme` when greenfield foundation gaps remain.
 steps:
   - { id: git-context-preflight,    required: true }
