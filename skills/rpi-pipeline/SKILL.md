@@ -1,5 +1,6 @@
 ---
 name: rpi-pipeline
+disable-model-invocation: true
 description: Authoritative RPI pipeline contract — phases, ordering rules, entry/exit gates, replan triggers, and role definitions. Load alongside any rpi-* skill for cross-phase rules.
 ---
 

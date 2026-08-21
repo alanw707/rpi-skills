@@ -1,5 +1,6 @@
 ---
 name: rpi-research
+disable-model-invocation: true
 description: Use only when the task requires a formal RPI research artifact under `docs/scope-research/` before planning or implementation for a non-trivial existing-code change. Not for ordinary debugging, quick file discovery, or lightweight investigation.
 ---
 # rpi-research
